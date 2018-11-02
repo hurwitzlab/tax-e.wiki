@@ -53,7 +53,7 @@ marine biome
    marine salt marsh biome -> Salt marsh (387)
    marine pelagic biome -> Pelagic (229)
       neritic pelagic zone biome -> Neritic zone (69)
-      oceanic pelagic zone biome
+      oceanic pelagic zone biome -> Photic zone (407)
    marine benthic biome  -> Benthic (234)                                                   
       marine neritic benthic zone biome                                                     
       marine bathyal zone biome                     
@@ -76,4 +76,8 @@ marine biome
    marine upwelling biome
 ```
 
-Notes: in the neritic zone the water column isn't deep enough not to be sun exposed [wiki ref](https://en.wikipedia.org/wiki/Neritic_zone) thus ENVO:neritic pelagic zone biome -> EBI:Neritic zone (69)
+Notes:
+
+In the neritic zone the water column isn't deep enough not to be sun exposed [wiki ref](https://en.wikipedia.org/wiki/Neritic_zone) thus ENVO:neritic pelagic zone biome -> EBI:Neritic zone (69)
+
+Making the assumption from [wiki ref](https://en.wikipedia.org/wiki/Abyssal_plain) that most Abyssal plain samples are within an abyssal zone biome, hence: ENVO:marine abyssal zone biome -> EBI:Abyssal plane (1146)
