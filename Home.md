@@ -88,35 +88,59 @@ Making the assumption from [wiki ref](https://en.wikipedia.org/wiki/Abyssal_plai
 
 Unfortunately I realized that the number filtering on the MGnify website is deceiving, it's not the number of samples run with all constraints it's just the total number. It looks like for pipeline 3.0 there arn't samples run at more detailed level or hierarchical annotation. I'll have to use pipeline version 2.0 (for the marine only data) and see which annotation terms I can actually get data for. 
 
-Trying to retrieve data from the site again with the filters: metagenomic, pipeline 2.0, then additionally with the biomes:
+Trying to retrieve data from the site again with the filters: metagenomic, the biomes, then pipeline 2.0, pipeline 3.0, then 4.0 (most missing):
+
+
+
+```
+Marine 1007, 1141
+   Oceanic 630, 213, 204
+      Abyssal plane 0, 0 
+      Photic zone 344, 0, 0
+      Sediment 26, 0 
+      Benthic 0, 0 
+      Aphotic zone 0, 0
+      Oil-contaminated 0, 0
+      Oil-contaminated sediments 0, 0
+   Coastal 7, 28, 0
+      Sediment 0, 3
+   Sediment 0, 33, 2
+   Intertidal zone 38, 10, 21
+      Coral reef 17, 0, 0
+      Oil-contaminated 0, 0
+      Salt marsh 0, 0 
+      Estuary 16, 0 
+         Sediment 0, 0
+      Sediment 0, 10
+      Mangrove swamp 0, 0
+      Microbialites 0, 0
+   Hydrothermal vents 61, 595, 0
+      Sediment 15, 0
+      Diffuse flow 0, 110
+      Microbial mats 0, 21 
+   Cold seeps 0, 0, 0
+      Sediment 0, 0
+   Marginal Sea 0, 0, 0
+   Oil-contaminated sediment 0, 3
+   Pelagic 0, 0, 0
+   Neritic zone 0, 0, 0
+
+```
+
+I had tried version 2 of the pipeline as photic zone had the most, but trying version 3 as second column. Pipeline 4.0 only has 733 marine total so probably less 3rd column. Pipeline 4.1 oceanic 0, prob skip 4.1 only 101 results for all marine. 
+
+Hence I think I will only take results from pipeline 2 as follows: 
 
 ```
 Marine 1007
    Oceanic 630
-      Abyssal plane 0
-      Photic zone 
-      Sediment 
-      Benthic 
-      Aphotic zone 
-   Coastal 
-      Sediment 
-   Sediment 
-   Intertidal zone 
-      Coral reef 
-      Oil-contaminated 
-      Salt marsh 
-      Estuary 
-         Sediment 
-   Sediment 
-   Hydrothermal vents 
-      Sediment 
-      Diffuse flow 
-   Cold seeps 
-      Sediment 
-   Marginal Sea 
-   Oil-contaminated sediment 
-   Pelagic 
-   Neritic zone 
+      Photic zone 344
+      Sediment 26
+   Coastal 7
+   Intertidal zone 38
+      Coral reef 17
+      Estuary 16
+   Hydrothermal vents 61
+      Sediment 15
 
 ```
-
