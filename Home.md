@@ -87,3 +87,36 @@ neritic pelagic zone biome: comprises the marine water column above a continenta
 Making the assumption from [wiki ref](https://en.wikipedia.org/wiki/Abyssal_plain) that most Abyssal plain samples are within an abyssal zone biome, hence: ENVO:marine abyssal zone biome -> EBI:Abyssal plane (1146)
 
 Unfortunately I realized that the number filtering on the MGnify website is deceiving, it's not the number of samples run with all constraints it's just the total number. It looks like for pipeline 3.0 there arn't samples run at more detailed level or hierarchical annotation. I'll have to use pipeline version 2.0 (for the marine only data) and see which annotation terms I can actually get data for. 
+
+Trying to retrieve data from the site again with the filters: metagenomic, pipeline 2.0, then additionally with the biomes:
+
+```
+Marine 1007
+   Oceanic 630
+      Abyssal plane 0
+      Photic zone 
+      Sediment 
+      Benthic 
+      Aphotic zone 
+   Coastal 
+      Sediment 
+   Sediment 
+   Intertidal zone 
+      Coral reef 
+      Oil-contaminated 
+      Salt marsh 
+      Estuary 
+         Sediment 
+   Sediment 
+   Hydrothermal vents 
+      Sediment 
+      Diffuse flow 
+   Cold seeps 
+      Sediment 
+   Marginal Sea 
+   Oil-contaminated sediment 
+   Pelagic 
+   Neritic zone 
+
+```
+
