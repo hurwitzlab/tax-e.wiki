@@ -49,27 +49,31 @@ The ENVO hierarchy looks like the following:
 
 ```
 marine biome
-   estuarine biome 
-   marine salt marsh biome 
-   marine pelagic biome
-      neritic pelagic zone biome
+   estuarine biome  -> Estuary (170)
+   marine salt marsh biome -> Salt marsh (387)
+   marine pelagic biome -> Pelagic (229)
+      neritic pelagic zone biome -> Neritic zone (69)
       oceanic pelagic zone biome
-   marine benthic biome                                                     
+   marine benthic biome  -> Benthic (234)                                                   
       marine neritic benthic zone biome                                                     
       marine bathyal zone biome                     
-      marine abyssal zone biome                             
+      marine abyssal zone biome -> Abyssal plane (1146)                           
       marine hadal zone biome                             
       marine reef biome
-         marine coral reef biome                                                        
+         marine coral reef biome -> Coral reef (976)                                                  
       marine hydrothermal vent biome
          marine black smoker biome
          marine white smoker biome
          marine ultramafic hydrothermal vent biome
          marine basaltic hydrothermal vent biome                                
-      marine cold seep biome
+      marine cold seep biome -> Cold seeps (604)
    epeiric sea biome 
-   marginal sea biome 
+   marginal sea biome -> Marginal Sea (307)
+      temperate marginal sea biome
+      tropical marginal sea biome
    mediterranean sea biome 
    ocean biome 
    marine upwelling biome
 ```
+
+Notes: in the neritic zone the water column isn't deep enough not to be sun exposed [wiki ref](https://en.wikipedia.org/wiki/Neritic_zone) thus ENVO:neritic pelagic zone biome -> EBI:Neritic zone (69)
