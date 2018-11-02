@@ -48,7 +48,7 @@ Marine (28945)
 The ENVO hierarchy looks like the following:
 
 ```
-marine biome
+marine biome -> Marine (28945)
    estuarine biome  -> Estuary (170)
    marine salt marsh biome -> Salt marsh (387)
    marine pelagic biome -> Pelagic (229)
@@ -80,4 +80,10 @@ Notes:
 
 In the neritic zone the water column isn't deep enough not to be sun exposed [wiki ref](https://en.wikipedia.org/wiki/Neritic_zone) thus ENVO:neritic pelagic zone biome -> EBI:Neritic zone (69)
 
+marine neritic benthic zone biome: comprises **sea floor** from the high tide mark to a continental shelf break.  
+
+neritic pelagic zone biome: comprises the marine water column above a continental shelf.
+
 Making the assumption from [wiki ref](https://en.wikipedia.org/wiki/Abyssal_plain) that most Abyssal plain samples are within an abyssal zone biome, hence: ENVO:marine abyssal zone biome -> EBI:Abyssal plane (1146)
+
+Unfortunately I realized that the number filtering on the MGnify website is deceiving, it's not the number of samples run with all constraints it's just the total number. It looks like for pipeline 3.0 there arn't samples run at more detailed level or hierarchical annotation. I'll have to use pipeline version 2.0 (for the marine only data) and see which annotation terms I can actually get data for. 
