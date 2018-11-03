@@ -13,14 +13,13 @@ The first will compare Marine, Human Digestive system, Soil, and Wastewater. I'm
 
 ### High Hierarchial Resolution dataset
 
-From the EBI biomes which have been run with pipeline 2.0 we have the following in their biome hierarchy with the number of processed samples:
+From the EBI biomes which have been run with pipeline 2.0 we have the following in their biome hierarchy with: the number of processed samples, link to ENVO biome term:
 
 ```
 Marine 1007 -> marine biome
-   Oceanic 630
-      Photic zone 344
+   Oceanic 630 -> ocean biome 
+      Photic zone 344 -> oceanic pelagic zone biome
       Sediment 26
-   Coastal 7
    Intertidal zone 38
       Coral reef 17 -> marine coral reef biome
       Estuary 16 -> estuarine biome
