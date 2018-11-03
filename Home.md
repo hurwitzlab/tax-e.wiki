@@ -38,48 +38,22 @@ Host-associated
 
 ### High Hierarchial Resolution dataset
 
-From the EBI biomes which have been run with pipeline 2.0 we have the following in their biome hierarchy with: the number of processed samples, link to ENVO biome term: Cap the maximum number per category to 45. 
+From the EBI biomes which have been run with pipeline 2.0 we have the following in their biome hierarchy with: the number of processed samples, link to ENVO biome term: Cap the maximum number per category to 38-45 (caping all at 38 gives ~400 samples). 
 
 ```
-Marine 1007 -> marine biome
-   Oceanic 630 -> ocean biome 
-      Photic zone 344 -> oceanic pelagic zone biome
-         Photic zone [-]
-      Sediment 26
-   Intertidal zone 38
-      Coral reef 17 -> marine coral reef biome
-      Estuary 16 -> estuarine biome
-   Hydrothermal vents 61 -> marine hydrothermal vent biome
-      Sediment 15
-
-```
-
-Alternative idea: 
-
-```
-marine biome -> Marine 1007 
+marine biome -> Marine 1007 (general)
    ocean biome -> Oceanic 630 (general)
-   marine pelagic biome (no ref)
+   marine pelagic biome (no reps)
       oceanic pelagic zone biome -> Photic zone 344 (general) 
          oceanic sea surface microlayer biome (top 0.001m) -> Photic zone [0-1]m 85
          oceanic sea surface biome (not in ENVO)           -> Photic zone [2-20]m 86
          oceanic epipelagic zone biome surface-(200-250)m -> Oceanic [21-200]m 98
          oceanic mesopelagic zone biome 200-1000m         -> Oceanic [201-1000]m 53
-         oceanic bathypelagic zone biome 1000-(2500or2700)m -> Oceanic [1001-2500]m 1
-         oceanic abyssopelagic zone biome (2500-2700)-6000m
-         oceanic hadal pelagic zone biome 6000m-10000m
-         oceanic benthopelagic zone biome 100m above the seafloor
-
-   marine benthic biome -> Sediment 26 (use Oceanic sediment as rep)  
+   marine benthic biome -> Sediment 26 (use Oceanic > Sediment as rep)  
       marine hydrothermal vent biome -> Hydrothermal vents 61 (most are between 1500 and 1550m depth)
-
-      marine reef biome ((no reps)
+      marine reef biome (no reps)
          marine coral reef biome -> Coral reef 17
-
    estuarine biome  -> Estuary 16
-
-   marine littoral zone (not biome but would fit here) -> Intertidal zone 38
-
-
+   marine littoral zone (not biome but would fit here if it were) -> Intertidal zone 38
 ```
 
