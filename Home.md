@@ -9,7 +9,32 @@ Two datasets of varying levels of hierarchical heterogeneity will be selected.
 
 ### Low Hierarchial Resolution dataset
 
-The first will compare Marine, Human Digestive system, Soil, and Wastewater. I'm wondering if it would be better to take terms from there broad level classes which are annotated at slightly deeper taxonomy levels for example instead of just Marine we could take a mix of EBI_MGnfy biomes which are subclasses of Marine biome, e.g. Oceanic Coastal and or Hydrothermal Vent. or Environmental/Aquatic/ Marine and Freshwater. 
+The first will compare Aquatic (marine and freshwater),Digestive systems (human and animal), Soil (0m, 1-100m), and Engineered systems (wastewater and food production). Where we will take 50 samples from each. 
+
+Analyses with filters: pipeline_version:3.0, experiment_type:metagenomic
+
+```
+Environmental
+   Aquatic
+      Marine 1141
+      Freshwater 264
+
+   Terrestrial
+      Soil 210
+         soil [0-0m] (depth) 84 
+         soil [1-100m] (depth) 50
+
+Engineered
+   Wastewater 105
+   Food production 147
+
+Host-associated
+   Human
+      Digestive system 1883
+   Mammals
+      Digestive system 956
+```
+
 
 ### High Hierarchial Resolution dataset
 
@@ -28,32 +53,3 @@ Marine 1007 -> marine biome
 
 ```
 
-
-```
-marine biome -> Marine (28945)
-   estuarine biome  -> Estuary (170)
-   marine salt marsh biome -> Salt marsh (387)
-   marine pelagic biome -> Pelagic (229)
-      neritic pelagic zone biome -> Neritic zone (69)
-      oceanic pelagic zone biome -> Photic zone (407)
-   marine benthic biome  -> Benthic (234)                                                   
-      marine neritic benthic zone biome                                                     
-      marine bathyal zone biome                     
-      marine abyssal zone biome -> Abyssal plane (1146)                           
-      marine hadal zone biome                             
-      marine reef biome
-         marine coral reef biome -> Coral reef (976)                                                  
-      marine hydrothermal vent biome
-         marine black smoker biome
-         marine white smoker biome
-         marine ultramafic hydrothermal vent biome
-         marine basaltic hydrothermal vent biome                                
-      marine cold seep biome -> Cold seeps (604)
-   epeiric sea biome 
-   marginal sea biome -> Marginal Sea (307)
-      temperate marginal sea biome
-      tropical marginal sea biome
-   mediterranean sea biome 
-   ocean biome 
-   marine upwelling biome
-```
