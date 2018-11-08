@@ -41,19 +41,21 @@ Host-associated
 From the EBI biomes which have been run with pipeline 2.0 we have the following in their biome hierarchy with: the number of processed samples, link to ENVO biome term: Cap the maximum number per category to 38-45 (caping all at 38 gives ~400 samples). 
 
 ```
-marine biome -> Marine 1007 (general)
-   ocean biome -> Oceanic 630 (general)
-   marine pelagic biome (no reps)
-      oceanic pelagic zone biome -> Photic zone 344 (general) 
-         oceanic sea surface microlayer biome (top 0.001m) -> Photic zone [0-1]m 85
-         oceanic sea surface biome (not in ENVO)           -> Photic zone [2-20]m 86
-         oceanic epipelagic zone biome (200-250)m          -> Oceanic [21-200]m 98
-         oceanic mesopelagic zone biome 200-1000m          -> Oceanic [201-1000]m 53
-   marine benthic biome -> Sediment 26 (use Oceanic > Sediment as rep)  
-      marine hydrothermal vent biome -> Hydrothermal vents 61 (most are between 1500 and 1550m depth)
-      marine reef biome (no reps)
+marine biome -> Marine 1007 
+   ocean biome -> Oceanic 630 
+   marine pelagic biome 
+      oceanic pelagic zone biome -> Photic zone 344 
+         oceanic sea surface microlayer biome -> Photic zone [0-1]m 85
+         oceanic sea surface biome -> Photic zone [2-20]m 86
+         oceanic epipelagic zone biome (200-250)m -> Oceanic [21-200]m 98
+         oceanic mesopelagic zone biome 200-1000m -> Oceanic [201-1000]m 53
+   marine benthic biome -> (Oceanic) Sediment 26   
+      marine hydrothermal vent biome -> Hydrothermal vents 61
+      marine reef biome 
          marine coral reef biome -> Coral reef 17
    estuarine biome  -> Estuary 16
-   marine littoral zone (not biome but would fit here if it were) -> Intertidal zone 38
+   marine littoral zone -> Intertidal zone 38
 ```
+
+
 
