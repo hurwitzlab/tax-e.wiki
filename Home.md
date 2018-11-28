@@ -53,7 +53,6 @@ marine biome -> Marine 1007
       marine hydrothermal vent biome -> Hydrothermal vents 61
       marine reef biome 
          marine coral reef biome -> Coral reef 17
-   estuarine biome  -> Estuary 16
    marine littoral zone -> Intertidal zone 38
 ```
 
