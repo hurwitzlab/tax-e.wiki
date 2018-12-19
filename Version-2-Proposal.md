@@ -1,0 +1,12 @@
+Proposal for the next round of Tax-E
+
+Make use of (potentially) all 11190 of the EBI biome metagenomes. Using TACC, download each one and run the InterPro (as well as mabye the InterPro2GO) component of the EBI pipeline, deleting the metagenomes as we go as not to take up too much disc space. We'll have to make sure that the metagenomes actually correspond to the correct biome that the EBI hierarchy isn't having us double count. I can do this work in parallel with the creation of ENVO terms for these biomes. 
+
+As per the results of round 1 hierarchical clustering, we got two main clusters, which were essentially well and badly annotated genomes. To overcome this we should use a threshold for the minimum number of interpro annotations by which to use a metagenome. Based on my survey of the metagenomes used in version 1, I suggest an initial cutoff of 1 million (we can refine to get an alternative value). 
+
+For each biome download all relevant metagenomes and run the interpro annotation pipeline, preserving only those of >1 million interpro hits for the taxonomy of ecosystems clustering analysis. Which we could then use to re-attempt the taxonomy of ecosystems question trying things like hierarchical clustering, LDA and HDA. 
+
+An additional venue to explore, perhaps a topic for Ken's masters thesis, we could also continue working on the classification of biomes using these datasets. We could test and train (using k-fold cross validation) the >1 million interpro hit biomes as the models for each of the biome classes (or at least for all the biome where we have sufficient coverage of good metagenomes). We'd build the classification model using all of the genomes but do k-fold cross validation to test it (as was described in Clayton's course). Next we could see how well these models do with less well annotated metagenomes i.e. the rest of the EBI biomes which had < 1 million interpro hits in the model and see how well the model classifies them with respect to their original labels. To make the results of this more useful we could categorize these by size i.e. something like 0-20,000, 40,000-80,000 ... up to 1 million. Then we could see how well different the classifier works on biome with different numbers of interpro annotations (also with respect to different biomes). Next, depending on how well these classification schemas work on the various levels of interpro annotations, we could use the models to try and assign biome labels to unlabeled metagenomes from ENA and or NCBI. 
+
+
+
